@@ -27,8 +27,7 @@ const rajdhani = Rajdhani({
 });
 
 export const metadata: Metadata = {
-  title: "Pizza Hot - Malatya'nın En Ateşli Pizzacısı",
-  description: "Malatya'nın ünlü acı biberleri ve özel soslarla hazırlanan eşsiz pizzalarımızı keşfedin. Malatya'da acılı pizza denince akla gelen ilk adres!",
+  title: "Pizza Hot",
 };
 
 export default function RootLayout({
